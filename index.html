@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        width: 200px;
+        height: 200px;
+        background-color: rgba(229, 255, 0, 0.24);
+      }
+      body {
+        background-color: #000;
+      }
+      img {
+       
+        display: block;
+        margin: 20px auto;
+      } 
+      button {
+        background-color: cornsilk;
+        border-radius: 20px;
+        display: block;
+        margin: 20px auto;
+        padding: 10px 20px;
+        font-size: 16px;
+      }
+    </style>
+    <script>
+      function clickMe(state) {
+        //alert(state);
+        if (state === 'on') {
+          document.body.style.backgroundColor = "yellow";
+          document.getElementById('bulb').setAttribute('src', 'img/bulb2.png')
+        } else {
+          document.body.style.backgroundColor = "black";
+           document.getElementById('bulb').setAttribute('src', 'img/bulb1.png')
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <img id="bulb" width="100" src="img/bulb1.png" />
+    <button onclick="clickMe('on')">on</button>
+    <button onclick="clickMe('off')">off</button>
+    <script></script>
+  </body>
+</html>
